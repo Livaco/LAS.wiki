@@ -6,6 +6,15 @@ By default, LAS comes with 31 commands. Each command has their own **Permission 
 - Any aliases
 All the commands are sorted in their modules.
 
+Module Index:
+- [Chat](https://github.com/Livaco/LAS/wiki/Command-Guide#chat)
+- [DarkRP](https://github.com/Livaco/LAS/wiki/Command-Guide#darkrp)
+- [Groups](https://github.com/Livaco/LAS/wiki/Command-Guide#groups)
+- [Misc](https://github.com/Livaco/LAS/wiki/Command-Guide#misc)
+- [Punishment](https://github.com/Livaco/LAS/wiki/Command-Guide#punishment)
+- [Teleport](https://github.com/Livaco/LAS/wiki/Command-Guide#Teleport)
+- [Utilities](https://github.com/Livaco/LAS/wiki/Command-Guide#utilities)
+
 
 # Chat
 ### Mute
